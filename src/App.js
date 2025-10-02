@@ -18,7 +18,7 @@ function App() {
   return (
     <div className="App">
     
-        <h1>{number}</h1>
+      <h1>{number}</h1>
    <button onClick={add}>add</button>
    
     <button onClick={less}>minus</button>
